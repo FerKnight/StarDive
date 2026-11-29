@@ -21,7 +21,8 @@ import {
 } from './filters.js';
 
 import {
-  renderCharacterCards
+  renderCharacterCards,
+  renderCharacterProfile
 } from './characters.js';
 
 import {
@@ -81,6 +82,7 @@ function saveActiveCategory() {
 let active = getInitialActiveCategory();
 
 const filterState = {};
+let selectedCharacterId = null;
 
 const $ = id => document.getElementById(id);
 
@@ -106,6 +108,7 @@ function renderTabs() {
   tabs.querySelectorAll('button').forEach(button => {
     button.addEventListener('click', () => {
       active = button.dataset.key;
+      selectedCharacterId = null;
 
       saveActiveCategory();
 
@@ -364,6 +367,15 @@ function renderContent() {
 
   if (!search || !content) return;
 
+  if (selectedCharacterId) {
+    const character = recordsFor('personajes').find(record =>
+      normalize(getField(record, ['id'])) === normalize(selectedCharacterId)
+    );
+
+    content.innerHTML = renderCharacterProfile(character);
+    return;
+  }
+
   const query = normalize(search.value);
 
   // La búsqueda global no se limita por la categoría ni por sus filtros.
@@ -414,8 +426,38 @@ function initEvents() {
     search.addEventListener('input', renderContent);
   }
 
-  // Expansión de fichas de artefactos.
+  // Navegación a perfiles individuales de personajes.
   if (content) {
+    content.addEventListener('click', event => {
+      const backButton = event.target.closest('[data-character-back]');
+
+      if (backButton) {
+        selectedCharacterId = null;
+        renderContent();
+        return;
+      }
+
+      const characterCard = event.target.closest('[data-character-id]');
+
+      if (characterCard) {
+        selectedCharacterId = characterCard.dataset.characterId;
+        renderContent();
+        return;
+      }
+    });
+
+    content.addEventListener('keydown', event => {
+      if (event.key !== 'Enter' && event.key !== ' ') return;
+
+      const characterCard = event.target.closest('[data-character-id]');
+      if (!characterCard) return;
+
+      event.preventDefault();
+      selectedCharacterId = characterCard.dataset.characterId;
+      renderContent();
+    });
+
+    // Expansión de fichas de artefactos.
     content.addEventListener('click', event => {
       const button = event.target.closest(
         '.artifact-card-button'
