@@ -1,3 +1,4 @@
+
 import {
   safe,
   escapeHtml,
@@ -194,6 +195,10 @@ function renderArtifactsProfile(character) {
   );
 }
 
+/* --------------------------------------------------
+   EQUIPAMIENTOS
+-------------------------------------------------- */
+
 const EQUIPMENT_PIECES = {
   '1': 'casco',
   '2': 'pechera',
@@ -201,11 +206,15 @@ const EQUIPMENT_PIECES = {
   '4': 'calzado'
 };
 
+const EQUIPMENT_ORDER = ['1', '2', '3', '4'];
+
 function parsePieceNumbers(value) {
   return String(value ?? '')
     .split(/[-,;\s]+/)
     .map(item => item.trim())
-    .filter(item => Object.prototype.hasOwnProperty.call(EQUIPMENT_PIECES, item));
+    .filter(item =>
+      Object.prototype.hasOwnProperty.call(EQUIPMENT_PIECES, item)
+    );
 }
 
 function findSet(conjuntos, id) {
@@ -218,91 +227,207 @@ function findSet(conjuntos, id) {
   ) || null;
 }
 
-function renderEquipmentSet(setId, pieceValue) {
-  const conjuntos = recordsFor('conjuntos');
-  const set = findSet(conjuntos, setId);
-  const setName = set
-    ? getField(set, ['nombre', 'name'])
-    : setId;
-  const pieceNumbers = parsePieceNumbers(pieceValue);
-  const pieceNames = pieceNumbers.map(number => EQUIPMENT_PIECES[number]);
-  const bonus2 = set ? getField(set, ['efecto_2_piezas']) : '';
-  const bonus4 = set ? getField(set, ['efecto_4_piezas']) : '';
+function getEquipmentSetData(setId, pieceValue, conjuntos) {
+  if (!hasValue(setId)) return null;
 
-  if (!hasValue(setId)) return '';
+  const set = findSet(conjuntos, setId);
+  const pieceNumbers = parsePieceNumbers(pieceValue);
+
+  return {
+    id: getField(set, ['id']) || setId,
+    name: getField(set, ['nombre', 'name']) || setId,
+    pieces: pieceNumbers,
+    bonus2: set ? getField(set, ['efecto_2_piezas']) : '',
+    bonus4: set ? getField(set, ['efecto_4_piezas']) : ''
+  };
+}
+
+function renderEquipmentPiece(pieceNumber, setData) {
+  const pieceName = EQUIPMENT_PIECES[pieceNumber];
+  const label = pieceName.charAt(0).toUpperCase() + pieceName.slice(1);
+
+  if (!setData) {
+    return (
+      '<article class="profile-equipment-piece" ' +
+        'style="display:grid;grid-template-columns:82px minmax(0,1fr);' +
+        'align-items:center;justify-items:stretch;gap:12px;' +
+        'padding:9px;border:1px solid rgba(148,163,184,.14);' +
+        'border-radius:7px;background:rgba(15,23,42,.35);text-align:left">' +
+        '<div class="profile-asset-image-wrap" ' +
+          'style="width:82px;height:72px">' +
+          '<span class="profile-image-fallback">Sin pieza</span>' +
+        '</div>' +
+        '<div style="display:grid;gap:5px;min-width:0">' +
+          '<strong style="color:#E2E8F0;font-size:12px">' +
+            escapeHtml(label) +
+          '</strong>' +
+          '<span style="color:var(--muted);font-size:10px">' +
+            'Sin conjunto asignado' +
+          '</span>' +
+        '</div>' +
+      '</article>'
+    );
+  }
+
+  const image = imagePath(
+    'equipamientos',
+    setData.id + '_' + pieceName
+  );
 
   return (
-    '<div class="profile-equipment-set">' +
-      '<div class="profile-equipment-set-heading">' +
-        '<h5>' + escapeHtml(setName || 'Conjunto sin nombre') + '</h5>' +
-        '<span>' + pieceNames.length + ' piezas</span>' +
+    '<article class="profile-equipment-piece" ' +
+      'style="display:grid;grid-template-columns:82px minmax(0,1fr);' +
+      'align-items:center;justify-items:stretch;gap:12px;' +
+      'padding:9px;border:1px solid rgba(148,163,184,.14);' +
+      'border-radius:7px;background:rgba(15,23,42,.35);text-align:left">' +
+      renderImage(
+        image,
+        label + ' - ' + setData.name,
+        'profile-equipment-piece-image',
+        label
+      ) +
+      '<div style="display:grid;gap:5px;min-width:0">' +
+        '<strong style="color:#E2E8F0;font-size:12px">' +
+          escapeHtml(label) +
+        '</strong>' +
+        '<span style="color:var(--cyan);font-size:10px;font-weight:850;' +
+          'overflow-wrap:anywhere">' +
+          escapeHtml(setData.name) +
+        '</span>' +
       '</div>' +
-      '<div class="profile-equipment-pieces">' +
-        (pieceNames.length
-          ? pieceNames.map(piece =>
-              '<div class="profile-equipment-piece">' +
-                renderImage(imagePath('equipamientos', setName + '_' + piece), piece, 'profile-equipment-piece-image', piece) +
-                '<span>' + escapeHtml(piece.charAt(0).toUpperCase() + piece.slice(1)) + '</span>' +
-              '</div>'
-            ).join('')
-          : '<div class="profile-data-empty">No se especificaron las piezas.</div>') +
-      '</div>' +
-      '<div class="profile-equipment-bonuses">' +
-        (pieceNames.length >= 2 && hasValue(bonus2)
-          ? '<div class="profile-bonus"><strong>2 piezas</strong><p>' +
-              escapeHtml(bonus2) + '</p></div>'
-          : '') +
-        (pieceNames.length === 4 && hasValue(bonus4)
-          ? '<div class="profile-bonus"><strong>4 piezas</strong><p>' +
-              escapeHtml(bonus4) + '</p></div>'
-          : '') +
-        (pieceNames.length >= 2 && !hasValue(bonus2) && !hasValue(bonus4)
-          ? '<div class="profile-data-empty">Los efectos de este conjunto todavía no están registrados.</div>'
-          : '') +
-      '</div>' +
+    '</article>'
+  );
+}
+
+function renderEquipmentBonuses(setData) {
+  if (!setData) return '';
+
+  const count = setData.pieces.length;
+  const bonuses = [];
+
+  if (count >= 2 && hasValue(setData.bonus2)) {
+    bonuses.push(
+      '<div class="profile-bonus">' +
+        '<strong>Efecto de 2 piezas</strong>' +
+        '<p>' + escapeHtml(setData.bonus2) + '</p>' +
+      '</div>'
+    );
+  }
+
+  if (count === 4 && hasValue(setData.bonus4)) {
+    bonuses.push(
+      '<div class="profile-bonus">' +
+        '<strong>Efecto de 4 piezas</strong>' +
+        '<p>' + escapeHtml(setData.bonus4) + '</p>' +
+      '</div>'
+    );
+  }
+
+  if (!bonuses.length) return '';
+
+  return (
+    '<div class="profile-equipment-bonuses" ' +
+      'style="display:grid;gap:8px;margin-top:5px">' +
+      bonuses.join('') +
     '</div>'
+  );
+}
+
+function renderEquipmentRecommendation(record, conjuntos) {
+  const firstSet = getEquipmentSetData(
+    getField(record, ['conjunto_1']),
+    getField(record, ['piezas_1']),
+    conjuntos
+  );
+
+  const secondSet = getEquipmentSetData(
+    getField(record, ['conjunto_2']),
+    getField(record, ['piezas_2']),
+    conjuntos
+  );
+
+  const sets = [firstSet, secondSet].filter(Boolean);
+
+  if (!sets.length) {
+    return '';
+  }
+
+  const pieceAssignments = {};
+
+  sets.forEach(setData => {
+    setData.pieces.forEach(pieceNumber => {
+      if (!pieceAssignments[pieceNumber]) {
+        pieceAssignments[pieceNumber] = setData;
+      }
+    });
+  });
+
+  const names = sets.map(setData => escapeHtml(setData.name)).join(' + ');
+
+  return (
+    '<article class="profile-equipment-config" ' +
+      'style="display:grid;grid-template-columns:minmax(0,1fr);' +
+      'gap:12px;min-width:0;padding:12px;border:1px solid var(--line);' +
+      'border-radius:9px;background:rgba(15,23,42,.35)">' +
+
+      '<h4 style="margin:0;color:var(--gold);font-size:14px;' +
+        'font-weight:950;line-height:1.35;overflow-wrap:anywhere">' +
+        names +
+      '</h4>' +
+
+      '<div class="profile-equipment-pieces" ' +
+        'style="display:grid;grid-template-columns:minmax(0,1fr);gap:8px">' +
+        EQUIPMENT_ORDER.map(pieceNumber =>
+          renderEquipmentPiece(
+            pieceNumber,
+            pieceAssignments[pieceNumber] || null
+          )
+        ).join('') +
+      '</div>' +
+
+      (sets.length
+        ? '<div style="display:grid;gap:12px">' +
+            sets.map(renderEquipmentBonuses).join('') +
+          '</div>'
+        : '') +
+
+    '</article>'
   );
 }
 
 function renderEquipmentProfile(character) {
   const id = getField(character, ['id']);
+  const conjuntos = recordsFor('conjuntos');
+
   const equipmentRows = recordsFor('equipos_personaje')
-    .filter(record => normalize(getField(record, ['id'])) === normalize(id))
-    .sort((a, b) => Number(getField(a, ['equipo']) || 0) - Number(getField(b, ['equipo']) || 0));
+    .filter(record =>
+      normalize(getField(record, ['id'])) === normalize(id)
+    )
+    .sort((a, b) =>
+      Number(getField(a, ['equipo']) || 0) -
+      Number(getField(b, ['equipo']) || 0)
+    );
+
+  const recommendations = equipmentRows
+    .map(record => renderEquipmentRecommendation(record, conjuntos))
+    .filter(Boolean);
 
   return (
     '<section class="character-profile-section">' +
       '<h3 class="character-profile-section-title">Equipamientos</h3>' +
-      (equipmentRows.length
-        ? '<div class="profile-equipment-configs">' +
-            equipmentRows.map((record, index) => {
-              const sets = [
-                renderEquipmentSet(
-                  getField(record, ['conjunto_1']),
-                  getField(record, ['piezas_1'])
-                ),
-                renderEquipmentSet(
-                  getField(record, ['conjunto_2']),
-                  getField(record, ['piezas_2'])
-                )
-              ].filter(Boolean);
-
-              return (
-                '<article class="profile-equipment-config">' +
-                  '<h4>Configuración ' +
-                    escapeHtml(getField(record, ['equipo']) || (index + 1)) +
-                  '</h4>' +
-                  (sets.length
-                    ? sets.join('')
-                    : '<div class="profile-data-empty">No hay conjuntos asignados.</div>') +
-                '</article>'
-              );
-            }).join('') +
+      (recommendations.length
+        ? '<div class="profile-equipment-configs" ' +
+            'style="display:grid;grid-template-columns:minmax(0,1fr);gap:14px">' +
+            recommendations.join('') +
           '</div>'
         : '<div class="profile-data-empty">No hay equipamientos recomendados registrados.</div>') +
     '</section>'
   );
 }
+
+/* --------------------------------------------------
+   MONSTERLINGS
+-------------------------------------------------- */
 
 function renderMonsterlingCard(name, monsterlings, isLink, isLegendary) {
   if (!hasValue(name)) return '';
@@ -345,6 +470,7 @@ function renderMonsterlingsProfile(character) {
         getField(recommendation, ['monster_3'])
       ]
     : [];
+
   const legendary = recommendation
     ? getField(recommendation, ['legendario'])
     : '';
@@ -388,7 +514,10 @@ export function renderCharacterProfile(character) {
         '<div class="character-profile-heading">' +
           '<h2>' + escapeHtml(name) + '</h2>' +
           '<div class="character-profile-meta">' +
-            (hasValue(element) ? '<span class="element-label"><span class="element-dot"></span>' + escapeHtml(element) + '</span>' : '') +
+            (hasValue(element)
+              ? '<span class="element-label"><span class="element-dot"></span>' +
+                  escapeHtml(element) + '</span>'
+              : '') +
             (hasValue(role) ? '<span>' + escapeHtml(role) + '</span>' : '') +
             (hasValue(range) ? '<span>' + escapeHtml(range) + '</span>' : '') +
           '</div>' +
