@@ -376,7 +376,7 @@ function renderEquipmentRecommendation(record, conjuntos) {
       '</h4>' +
 
       '<div class="profile-equipment-pieces" ' +
-        'style="display:grid;grid-template-columns:minmax(0,1fr);gap:8px">' +
+        'style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px">' +
         EQUIPMENT_ORDER.map(pieceNumber =>
           renderEquipmentPiece(
             pieceNumber,
