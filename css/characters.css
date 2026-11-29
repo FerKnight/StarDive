@@ -1,4 +1,3 @@
-
 .character-grid{
   grid-template-columns:repeat(5,minmax(0,1fr));
   grid-auto-rows:110px;
@@ -553,3 +552,105 @@
 }
 
 .profile-image-fallback[hidden]{display:none}
+
+
+/* AJUSTES EXCLUSIVOS DEL PERFIL INDIVIDUAL */
+.character-profile .profile-effect-toggle{
+  border-top:1px solid rgba(148,163,184,.16);
+  padding-top:8px;
+}
+.character-profile .profile-effect-toggle>summary,
+.character-profile .profile-monsterling-link-toggle>summary{
+  color:var(--cyan);
+  font-size:10px;
+  font-weight:950;
+  text-transform:uppercase;
+  letter-spacing:.04em;
+  cursor:pointer;
+  list-style:none;
+  user-select:none;
+}
+.character-profile .profile-effect-toggle>summary::-webkit-details-marker,
+.character-profile .profile-monsterling-link-toggle>summary::-webkit-details-marker{
+  display:none;
+}
+.character-profile .profile-effect-toggle>summary::after,
+.character-profile .profile-monsterling-link-toggle>summary::after{
+  content:"+";
+  float:right;
+  font-size:14px;
+}
+.character-profile .profile-effect-toggle[open]>summary::after,
+.character-profile .profile-monsterling-link-toggle[open]>summary::after{
+  content:"−";
+}
+.character-profile .profile-effect{
+  border:0;
+  padding-top:5px;
+}
+.character-profile .profile-equipment-configs{
+  display:flex;
+  flex-flow:row wrap;
+  align-items:stretch;
+}
+.character-profile .profile-equipment-config{
+  flex:1 1 320px;
+}
+.character-profile .profile-equipment-set{
+  min-width:0;
+}
+.character-profile .profile-equipment-pieces{
+  grid-template-columns:repeat(4,minmax(0,1fr));
+}
+.character-profile .profile-monsterling-grid{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:8px;
+  min-width:0;
+}
+.character-profile .profile-monsterling-card{
+  min-width:0;
+  padding:8px;
+}
+.character-profile .profile-monsterling-card>.profile-asset-image-wrap{
+  height:clamp(64px,12vw,120px);
+}
+.character-profile .profile-monsterling-card h5{
+  font-size:clamp(9px,1.2vw,13px);
+  text-align:center;
+}
+.character-profile .profile-monsterling-link-slot{
+  border-top-color:#EF4444;
+  box-shadow:inset 0 2px 0 #EF4444;
+}
+.character-profile .profile-monsterling-link-toggle{
+  display:block;
+  min-width:0;
+  border-top:1px solid rgba(148,163,184,.14);
+  padding-top:7px;
+}
+.character-profile .profile-monsterling-link{
+  margin-top:8px;
+  padding-top:7px;
+  border-top:1px solid rgba(148,163,184,.14);
+}
+@media(max-width:520px){
+  .character-profile .profile-monsterling-grid{
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:5px;
+  }
+  .character-profile .profile-monsterling-card{
+    gap:6px;
+    padding:5px;
+  }
+  .character-profile .profile-monsterling-card>.profile-asset-image-wrap{
+    height:clamp(52px,18vw,82px);
+  }
+  .character-profile .profile-monsterling-card h5{
+    font-size:9px;
+    line-height:1.15;
+  }
+  .character-profile .profile-artifact-grid{
+    grid-template-columns:minmax(0,1fr);
+  }
+}
