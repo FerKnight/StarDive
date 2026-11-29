@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T05:24:56.070Z",
+  "generatedAt": "2026-11-29T06:28:14.937Z",
   "personajes": [
     {
       "id": "angel",
@@ -2360,6 +2360,13 @@
       "monster_link": "Guardian de el dorado",
       "monster_2": "Asaltante cuchara",
       "monster_3": "Amon",
+      "legendario": "Reginula"
+    },
+    {
+      "id": "mad",
+      "monster_link": "Duoxini",
+      "monster_2": "Secuaz de hielo",
+      "monster_3": "Scar",
       "legendario": "Reginula"
     }
   ],
