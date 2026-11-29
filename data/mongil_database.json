@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-21T05:54:08.018Z",
+  "generatedAt": "2026-11-29T05:24:56.070Z",
   "personajes": [
     {
       "id": "angel",
@@ -2156,6 +2156,935 @@
       "region": "Sector 3",
       "efecto de rango": "",
       "enlace": ""
+    }
+  ],
+  "monsterlings_personaje": [
+    {
+      "id": "angel",
+      "monster_link": "Guardian de el dorado",
+      "monster_2": "Gulgak",
+      "monster_3": "Amon",
+      "legendario": "Reginula"
+    },
+    {
+      "id": "benjamin",
+      "monster_link": "Raptor fidelis",
+      "monster_2": "Gulgak",
+      "monster_3": "Lechona",
+      "legendario": "Reginula"
+    },
+    {
+      "id": "bonnie",
+      "monster_link": "Guardian de el dorado",
+      "monster_2": "Olvido",
+      "monster_3": "Gulgak",
+      "legendario": "Reginula"
+    },
+    {
+      "id": "brisshell",
+      "monster_link": "Secuaz de piedra",
+      "monster_2": "Scar",
+      "monster_3": "Coloso ajustado",
+      "legendario": "Reginula"
+    },
+    {
+      "id": "chloe",
+      "monster_link": "Nagi",
+      "monster_2": "Secuaz de hielo",
+      "monster_3": "Horda de chatarra",
+      "legendario": "Reginula"
+    },
+    {
+      "id": "cloud",
+      "monster_link": "Sombra roja",
+      "monster_2": "Secuaz de piedra",
+      "monster_3": "Horda de chatarra",
+      "legendario": "Sorin"
+    },
+    {
+      "id": "daisy",
+      "monster_link": "Demonio",
+      "monster_2": "Custos",
+      "monster_3": "Odong de la ciénaga",
+      "legendario": "Reginula"
+    },
+    {
+      "id": "ellie",
+      "monster_link": "Secuaz de piedra",
+      "monster_2": "Secuaz de hielo",
+      "monster_3": "Scar",
+      "legendario": "Reginula"
+    },
+    {
+      "id": "esther",
+      "monster_link": "Nagi",
+      "monster_2": "Secuaz de hielo",
+      "monster_3": "Horda de chatarra",
+      "legendario": "Reginula"
+    },
+    {
+      "id": "flare",
+      "monster_link": "Guardian de el dorado",
+      "monster_2": "Secuaz de hielo",
+      "monster_3": "Gulgak",
+      "legendario": "Reginula"
+    },
+    {
+      "id": "francis",
+      "monster_link": "Demonio",
+      "monster_2": "Custos",
+      "monster_3": "Odong de la ciénaga",
+      "legendario": "Reginula"
+    },
+    {
+      "id": "francis_verano",
+      "monster_link": "Demonio",
+      "monster_2": "Custos",
+      "monster_3": "Odong de la ciénaga",
+      "legendario": "Reginula"
+    },
+    {
+      "id": "gabi",
+      "monster_link": "Secuaz de piedra",
+      "monster_2": "Scar",
+      "monster_3": "Coloso ajustado",
+      "legendario": "Reginula"
+    },
+    {
+      "id": "isabella",
+      "monster_link": "Sombra azul",
+      "monster_2": "Secuaz de hielo",
+      "monster_3": "Luppo de sombra lunar",
+      "legendario": "Sorin"
+    },
+    {
+      "id": "jiwon",
+      "monster_link": "Guardian de el dorado",
+      "monster_2": "Olvido",
+      "monster_3": "Gulgak",
+      "legendario": "Reginula"
+    },
+    {
+      "id": "leeho",
+      "monster_link": "Guardian de el dorado",
+      "monster_2": "Gulgak",
+      "monster_3": "Amon",
+      "legendario": "Reginula"
+    },
+    {
+      "id": "mabel",
+      "monster_link": "Horda de chatarra",
+      "monster_2": "Gulgak",
+      "monster_3": "Lechona",
+      "legendario": "Reginula"
+    },
+    {
+      "id": "mina",
+      "monster_link": "Duoxini",
+      "monster_2": "Secuaz de hielo",
+      "monster_3": "Scar",
+      "legendario": "Reginula"
+    },
+    {
+      "id": "nagi",
+      "monster_link": "Demonio",
+      "monster_2": "Horda limpia",
+      "monster_3": "Amon",
+      "legendario": "Reginula"
+    },
+    {
+      "id": "narae",
+      "monster_link": "Blanquin",
+      "monster_2": "Gulgak",
+      "monster_3": "Amon",
+      "legendario": "Sorin"
+    },
+    {
+      "id": "ophelia",
+      "monster_link": "Sombra roja",
+      "monster_2": "Secuaz de hielo",
+      "monster_3": "Scar",
+      "legendario": "Sorin"
+    },
+    {
+      "id": "penny",
+      "monster_link": "Horda de chatarra",
+      "monster_2": "Scar",
+      "monster_3": "Lechona",
+      "legendario": "Reginula"
+    },
+    {
+      "id": "reina",
+      "monster_link": "Raptor fidelis",
+      "monster_2": "Gulgak",
+      "monster_3": "Lechona",
+      "legendario": "Reginula"
+    },
+    {
+      "id": "sangun",
+      "monster_link": "Nagi",
+      "monster_2": "Secuaz de hielo",
+      "monster_3": "Horda de chatarra",
+      "legendario": "Reginula"
+    },
+    {
+      "id": "sera",
+      "monster_link": "Sombra azul",
+      "monster_2": "Secuaz de hielo",
+      "monster_3": "Horda de chatarra",
+      "legendario": "Sorin"
+    },
+    {
+      "id": "verna",
+      "monster_link": "Duoxini",
+      "monster_2": "Secuaz de hielo",
+      "monster_3": "Scar",
+      "legendario": "Reginula"
+    },
+    {
+      "id": "verna_verano",
+      "monster_link": "Duoxini",
+      "monster_2": "Secuaz de hielo",
+      "monster_3": "Scar",
+      "legendario": "Reginula"
+    },
+    {
+      "id": "vivian",
+      "monster_link": "Demonio",
+      "monster_2": "Amon",
+      "monster_3": "Ragnadon",
+      "legendario": "Reginula"
+    },
+    {
+      "id": "yeonhwa",
+      "monster_link": "Guardian de el dorado",
+      "monster_2": "Asaltante cuchara",
+      "monster_3": "Amon",
+      "legendario": "Reginula"
+    }
+  ],
+  "artefactos_personaje": [
+    {
+      "id": "angel",
+      "nombre": "Angel",
+      "tipo": "Asesino",
+      "alternativa_grado4_1": "Determinacion del cazador de tigres",
+      "alternativa_grado4_2": "",
+      "alternativa_grado4_3": ""
+    },
+    {
+      "id": "benjamin",
+      "nombre": "Benjamin",
+      "tipo": "Asesino",
+      "alternativa_grado4_1": "Loto sombrio",
+      "alternativa_grado4_2": "",
+      "alternativa_grado4_3": ""
+    },
+    {
+      "id": "bonnie",
+      "nombre": "Bonnie",
+      "tipo": "Apoyo",
+      "alternativa_grado4_1": "Halo celestial de protección",
+      "alternativa_grado4_2": "Halo celestial de sabiduría",
+      "alternativa_grado4_3": ""
+    },
+    {
+      "id": "brisshell",
+      "nombre": "Brisshell",
+      "tipo": "Asesino",
+      "alternativa_grado4_1": "Oscuridad siniestra",
+      "alternativa_grado4_2": "",
+      "alternativa_grado4_3": ""
+    },
+    {
+      "id": "chloe",
+      "nombre": "Chloe",
+      "tipo": "Luchador",
+      "alternativa_grado4_1": "Lucha sangrienta",
+      "alternativa_grado4_2": "",
+      "alternativa_grado4_3": ""
+    },
+    {
+      "id": "cloud",
+      "nombre": "Cloud",
+      "tipo": "Destructor",
+      "alternativa_grado4_1": "Presagio de despertar",
+      "alternativa_grado4_2": "Subidon de azucar",
+      "alternativa_grado4_3": ""
+    },
+    {
+      "id": "daisy",
+      "nombre": "Daisy",
+      "tipo": "Apoyo",
+      "alternativa_grado4_1": "Plenitud de amor",
+      "alternativa_grado4_2": "Halo celestial de protección",
+      "alternativa_grado4_3": "Halo celestial de sabiduría"
+    },
+    {
+      "id": "ellie",
+      "nombre": "Ellie",
+      "tipo": "Destructor",
+      "alternativa_grado4_1": "Presagio de despertar",
+      "alternativa_grado4_2": "",
+      "alternativa_grado4_3": ""
+    },
+    {
+      "id": "esther",
+      "nombre": "Esther",
+      "tipo": "Asesino",
+      "alternativa_grado4_1": "Oscuridad siniestra",
+      "alternativa_grado4_2": "",
+      "alternativa_grado4_3": ""
+    },
+    {
+      "id": "flare",
+      "nombre": "Flare",
+      "tipo": "Destructor",
+      "alternativa_grado4_1": "Presagio de despertar",
+      "alternativa_grado4_2": "Subidon de azucar",
+      "alternativa_grado4_3": ""
+    },
+    {
+      "id": "francis",
+      "nombre": "Francis",
+      "tipo": "Apoyo",
+      "alternativa_grado4_1": "Fragancia forestal",
+      "alternativa_grado4_2": "Halo celestial de protección",
+      "alternativa_grado4_3": "Halo celestial de sabiduría"
+    },
+    {
+      "id": "francis_verano",
+      "nombre": "Francis Verano",
+      "tipo": "Apoyo",
+      "alternativa_grado4_1": "Fragancia forestal",
+      "alternativa_grado4_2": "Halo celestial de protección",
+      "alternativa_grado4_3": "Halo celestial de sabiduría"
+    },
+    {
+      "id": "gabi",
+      "nombre": "Gabi",
+      "tipo": "Luchador",
+      "alternativa_grado4_1": "Lucha sangrienta",
+      "alternativa_grado4_2": "",
+      "alternativa_grado4_3": ""
+    },
+    {
+      "id": "isabella",
+      "nombre": "Isabella",
+      "tipo": "Destructor",
+      "alternativa_grado4_1": "Aventurero soñador",
+      "alternativa_grado4_2": "Presagio de despertar",
+      "alternativa_grado4_3": "Subidon de azucar"
+    },
+    {
+      "id": "jiwon",
+      "nombre": "Jiwon",
+      "tipo": "Apoyo",
+      "alternativa_grado4_1": "Miembro descoordinado de una banda militar",
+      "alternativa_grado4_2": "Halo celestial de protección",
+      "alternativa_grado4_3": "Halo celestial de sabiduría"
+    },
+    {
+      "id": "leeho",
+      "nombre": "Leeho",
+      "tipo": "Asesino",
+      "alternativa_grado4_1": "Oscuridad siniestra",
+      "alternativa_grado4_2": "",
+      "alternativa_grado4_3": ""
+    },
+    {
+      "id": "mabel",
+      "nombre": "Mabel",
+      "tipo": "Destructor",
+      "alternativa_grado4_1": "Caballeria implacable",
+      "alternativa_grado4_2": "Presagio de despertar",
+      "alternativa_grado4_3": "Subidon de azucar"
+    },
+    {
+      "id": "mina",
+      "nombre": "Mina",
+      "tipo": "Luchador",
+      "alternativa_grado4_1": "Espada de fuego honesta",
+      "alternativa_grado4_2": "Lucha sangrienta",
+      "alternativa_grado4_3": ""
+    },
+    {
+      "id": "nagi",
+      "nombre": "Nagi",
+      "tipo": "Destructor",
+      "alternativa_grado4_1": "Presagio de despertar",
+      "alternativa_grado4_2": "Subidon de azucar",
+      "alternativa_grado4_3": ""
+    },
+    {
+      "id": "narae",
+      "nombre": "Narae",
+      "tipo": "Apoyo",
+      "alternativa_grado4_1": "Halo celestial de protección",
+      "alternativa_grado4_2": "Halo celestial de sabiduría",
+      "alternativa_grado4_3": ""
+    },
+    {
+      "id": "ophelia",
+      "nombre": "Ophelia",
+      "tipo": "Luchador",
+      "alternativa_grado4_1": "La llave de futuras cerraduras",
+      "alternativa_grado4_2": "Lucha sangrienta",
+      "alternativa_grado4_3": ""
+    },
+    {
+      "id": "penny",
+      "nombre": "Penny",
+      "tipo": "Luchador",
+      "alternativa_grado4_1": "Lucha sangrienta",
+      "alternativa_grado4_2": "",
+      "alternativa_grado4_3": ""
+    },
+    {
+      "id": "reina",
+      "nombre": "Reina",
+      "tipo": "Destructor",
+      "alternativa_grado4_1": "Presagio de despertar",
+      "alternativa_grado4_2": "Subidon de azucar",
+      "alternativa_grado4_3": ""
+    },
+    {
+      "id": "sangun",
+      "nombre": "Sangun",
+      "tipo": "Luchador",
+      "alternativa_grado4_1": "Lucha sangrienta",
+      "alternativa_grado4_2": "",
+      "alternativa_grado4_3": ""
+    },
+    {
+      "id": "sera",
+      "nombre": "Sera",
+      "tipo": "Luchador",
+      "alternativa_grado4_1": "Lucha sangrienta",
+      "alternativa_grado4_2": "",
+      "alternativa_grado4_3": ""
+    },
+    {
+      "id": "verna",
+      "nombre": "Verna",
+      "tipo": "Luchador",
+      "alternativa_grado4_1": "Lucha sangrienta",
+      "alternativa_grado4_2": "",
+      "alternativa_grado4_3": ""
+    },
+    {
+      "id": "verna_verano",
+      "nombre": "Verna Verano",
+      "tipo": "Luchador",
+      "alternativa_grado4_1": "Espada de fuego honesta",
+      "alternativa_grado4_2": "Lucha sangrienta",
+      "alternativa_grado4_3": ""
+    },
+    {
+      "id": "vivian",
+      "nombre": "Vivian",
+      "tipo": "Apoyo",
+      "alternativa_grado4_1": "Halo celestial de protección",
+      "alternativa_grado4_2": "Halo celestial de sabiduría",
+      "alternativa_grado4_3": ""
+    },
+    {
+      "id": "yeonhwa",
+      "nombre": "Yeonhwa",
+      "tipo": "Asesino",
+      "alternativa_grado4_1": "Vuelo del halcon",
+      "alternativa_grado4_2": "",
+      "alternativa_grado4_3": ""
+    },
+    {
+      "id": "mad",
+      "nombre": "M.A.D.",
+      "tipo": "Asesino",
+      "alternativa_grado4_1": "Oscuridad siniestra",
+      "alternativa_grado4_2": "Determinacion del cazador de tigres",
+      "alternativa_grado4_3": ""
+    }
+  ],
+  "equipos_personaje": [
+    {
+      "id": "angel",
+      "equipo": "1",
+      "conjunto_1": "noche_de_luna_llena",
+      "piezas_1": "1-2-3-4",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "angel",
+      "equipo": "2",
+      "conjunto_1": "arbol_milenario",
+      "piezas_1": "1-2",
+      "conjunto_2": "noche_de_luna_llena",
+      "piezas_2": "3-4"
+    },
+    {
+      "id": "benjamin",
+      "equipo": "1",
+      "conjunto_1": "rey_espiritual",
+      "piezas_1": "1-2-3-4",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "benjamin",
+      "equipo": "2",
+      "conjunto_1": "",
+      "piezas_1": "",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "bonnie",
+      "equipo": "1",
+      "conjunto_1": "nivel_de_gloton",
+      "piezas_1": "1-2-3-4",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "bonnie",
+      "equipo": "2",
+      "conjunto_1": "",
+      "piezas_1": "",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "brisshell",
+      "equipo": "1",
+      "conjunto_1": "viento_de_poniente",
+      "piezas_1": "1-2-3-4",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "brisshell",
+      "equipo": "2",
+      "conjunto_1": "sirius",
+      "piezas_1": "1-2-3-4",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "chloe",
+      "equipo": "1",
+      "conjunto_1": "abismo",
+      "piezas_1": "1-2-3-4",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "chloe",
+      "equipo": "2",
+      "conjunto_1": "",
+      "piezas_1": "",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "cloud",
+      "equipo": "1",
+      "conjunto_1": "juez",
+      "piezas_1": "1-2-3-4",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "cloud",
+      "equipo": "2",
+      "conjunto_1": "flores_en_todo_su_esplendor",
+      "piezas_1": "1-4",
+      "conjunto_2": "tirano_del_bosque",
+      "piezas_2": "2-3"
+    },
+    {
+      "id": "daisy",
+      "equipo": "1",
+      "conjunto_1": "sirius",
+      "piezas_1": "1-2-3-4",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "daisy",
+      "equipo": "2",
+      "conjunto_1": "",
+      "piezas_1": "",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "ellie",
+      "equipo": "1",
+      "conjunto_1": "viento_de_poniente",
+      "piezas_1": "1-2-3-4",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "ellie",
+      "equipo": "2",
+      "conjunto_1": "",
+      "piezas_1": "",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "esther",
+      "equipo": "1",
+      "conjunto_1": "abismo",
+      "piezas_1": "1-2-3-4",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "esther",
+      "equipo": "2",
+      "conjunto_1": "",
+      "piezas_1": "",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "flare",
+      "equipo": "1",
+      "conjunto_1": "noche_de_luna_llena",
+      "piezas_1": "1-2-3-4",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "flare",
+      "equipo": "2",
+      "conjunto_1": "banquete_grandioso_de_gloton",
+      "piezas_1": "1-2",
+      "conjunto_2": "noche_de_luna_llena",
+      "piezas_2": "3-4"
+    },
+    {
+      "id": "francis",
+      "equipo": "1",
+      "conjunto_1": "sirius",
+      "piezas_1": "1-2-3-4",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "francis",
+      "equipo": "2",
+      "conjunto_1": "",
+      "piezas_1": "",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "francis_verano",
+      "equipo": "1",
+      "conjunto_1": "sirius",
+      "piezas_1": "1-2-3-4",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "francis_verano",
+      "equipo": "2",
+      "conjunto_1": "",
+      "piezas_1": "",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "gabi",
+      "equipo": "1",
+      "conjunto_1": "viento_de_poniente",
+      "piezas_1": "1-2-3-4",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "gabi",
+      "equipo": "2",
+      "conjunto_1": "",
+      "piezas_1": "",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "isabella",
+      "equipo": "1",
+      "conjunto_1": "juez",
+      "piezas_1": "1-2-3-4",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "isabella",
+      "equipo": "2",
+      "conjunto_1": "",
+      "piezas_1": "",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "jiwon",
+      "equipo": "1",
+      "conjunto_1": "nivel_de_gloton",
+      "piezas_1": "1-2-3-4",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "jiwon",
+      "equipo": "2",
+      "conjunto_1": "",
+      "piezas_1": "",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "leeho",
+      "equipo": "1",
+      "conjunto_1": "noche_de_luna_llena",
+      "piezas_1": "1-2-3-4",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "leeho",
+      "equipo": "2",
+      "conjunto_1": "arbol_milenario",
+      "piezas_1": "1-2",
+      "conjunto_2": "noche_de_luna_llena",
+      "piezas_2": "3-4"
+    },
+    {
+      "id": "mabel",
+      "equipo": "1",
+      "conjunto_1": "rey_espiritual",
+      "piezas_1": "1-2-3-4",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "mabel",
+      "equipo": "2",
+      "conjunto_1": "",
+      "piezas_1": "",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "mina",
+      "equipo": "1",
+      "conjunto_1": "noche_de_luna_llena",
+      "piezas_1": "1-2-3-4",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "mina",
+      "equipo": "2",
+      "conjunto_1": "",
+      "piezas_1": "",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "nagi",
+      "equipo": "1",
+      "conjunto_1": "abismo",
+      "piezas_1": "1-2-3-4",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "nagi",
+      "equipo": "2",
+      "conjunto_1": "",
+      "piezas_1": "",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "narae",
+      "equipo": "1",
+      "conjunto_1": "senor_de_la_cienaga",
+      "piezas_1": "1-2-3-4",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "narae",
+      "equipo": "2",
+      "conjunto_1": "",
+      "piezas_1": "",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "ophelia",
+      "equipo": "1",
+      "conjunto_1": "juez",
+      "piezas_1": "1-2-3-4",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "ophelia",
+      "equipo": "2",
+      "conjunto_1": "flores_en_todo_su_esplendor",
+      "piezas_1": "1-4",
+      "conjunto_2": "tirano_del_bosque",
+      "piezas_2": "2-3"
+    },
+    {
+      "id": "penny",
+      "equipo": "1",
+      "conjunto_1": "rey_espiritual",
+      "piezas_1": "1-2-3-4",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "penny",
+      "equipo": "2",
+      "conjunto_1": "",
+      "piezas_1": "",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "reina",
+      "equipo": "1",
+      "conjunto_1": "rey_espiritual",
+      "piezas_1": "1-2-3-4",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "reina",
+      "equipo": "2",
+      "conjunto_1": "",
+      "piezas_1": "",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "sangun",
+      "equipo": "1",
+      "conjunto_1": "abismo",
+      "piezas_1": "1-2-3-4",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "sangun",
+      "equipo": "2",
+      "conjunto_1": "",
+      "piezas_1": "",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "sera",
+      "equipo": "1",
+      "conjunto_1": "juez",
+      "piezas_1": "1-2-3-4",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "sera",
+      "equipo": "2",
+      "conjunto_1": "flores_en_todo_su_esplendor",
+      "piezas_1": "1-4",
+      "conjunto_2": "tirano_del_bosque",
+      "piezas_2": "2-3"
+    },
+    {
+      "id": "verna",
+      "equipo": "1",
+      "conjunto_1": "noche_de_luna_llena",
+      "piezas_1": "1-2-3-4",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "verna",
+      "equipo": "2",
+      "conjunto_1": "",
+      "piezas_1": "",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "verna_verano",
+      "equipo": "1",
+      "conjunto_1": "noche_de_luna_llena",
+      "piezas_1": "1-2-3-4",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "verna_verano",
+      "equipo": "2",
+      "conjunto_1": "",
+      "piezas_1": "",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "vivian",
+      "equipo": "1",
+      "conjunto_1": "arbol_milenario",
+      "piezas_1": "1-2",
+      "conjunto_2": "noche_de_luna_llena",
+      "piezas_2": "3-4"
+    },
+    {
+      "id": "vivian",
+      "equipo": "2",
+      "conjunto_1": "",
+      "piezas_1": "",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "yeonhwa",
+      "equipo": "1",
+      "conjunto_1": "rey_espiritual",
+      "piezas_1": "1-2-3-4",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "yeonhwa",
+      "equipo": "2",
+      "conjunto_1": "",
+      "piezas_1": "",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "mad",
+      "equipo": "1",
+      "conjunto_1": "noche_de_luna_llena",
+      "piezas_1": "1-2-3-4",
+      "conjunto_2": "",
+      "piezas_2": ""
+    },
+    {
+      "id": "mad",
+      "equipo": "2",
+      "conjunto_1": "arbol_milenario",
+      "piezas_1": "1-2",
+      "conjunto_2": "noche_de_luna_llena",
+      "piezas_2": "3-4"
     }
   ],
   "regiones": [
