@@ -128,23 +128,20 @@ function renderArtifactCard(artifact, label) {
   }
 
   const name = getField(artifact, ['nombre', 'name']) ?? 'Sin nombre';
-  const grade = getField(artifact, ['grado', 'grade']);
   const role = getField(artifact, ['rol', 'tipo']);
   const substat = getField(artifact, ['Sub estadistica', 'sub_estadistica', 'substat']);
   const effect = getField(artifact, ['efecto de habilidad', 'efecto_de_habilidad', 'efecto']);
 
   return (
-    '<article class="profile-artifact-card ' +
-      (String(grade) === '5' ? 'rarity-5' : String(grade) === '4' ? 'rarity-4' : '') + '">' +
+    '<article class="profile-artifact-card">' +
       '<div class="profile-artifact-label">' + escapeHtml(label) + '</div>' +
       '<div class="profile-artifact-main">' +
         renderImage(imagePath('artefactos', name), name, 'profile-artifact-image') +
         '<div class="profile-artifact-info">' +
           '<h4>' + escapeHtml(name) + '</h4>' +
-          '<div class="profile-artifact-meta">' +
-            (hasValue(grade) ? '<span>Grado ' + escapeHtml(grade) + '</span>' : '') +
-            (hasValue(role) ? '<span>' + escapeHtml(role) + '</span>' : '') +
-          '</div>' +
+          (hasValue(role)
+            ? '<div class="profile-artifact-meta"><span>' + escapeHtml(role) + '</span></div>'
+            : '') +
           (hasValue(substat)
             ? '<div class="profile-detail-line"><strong>Subestadística:</strong> ' +
                 escapeHtml(substat) + '</div>'
@@ -152,8 +149,9 @@ function renderArtifactCard(artifact, label) {
         '</div>' +
       '</div>' +
       (hasValue(effect)
-        ? '<div class="profile-effect"><strong>Efecto</strong><p>' +
-            escapeHtml(effect) + '</p></div>'
+        ? '<details class="profile-effect-toggle"><summary>Efecto</summary>' +
+            '<div class="profile-effect"><p>' + escapeHtml(effect) + '</p></div>' +
+          '</details>'
         : '') +
     '</article>'
   );
@@ -185,12 +183,11 @@ function renderArtifactsProfile(character) {
       '<div class="profile-artifact-grid">' +
         renderArtifactCard(mainArtifact, 'Artefacto principal') +
         '<div class="profile-variation-column">' +
-          '<div class="profile-variation-title">Variación</div>' +
           (variants.length
             ? variants.map((artifact, index) =>
                 renderArtifactCard(artifact, 'Alternativa ' + (index + 1))
               ).join('')
-            : '<div class="profile-data-empty">No hay variaciones registradas.</div>') +
+            : '<div class="profile-data-empty">No hay artefactos alternativos registrados.</div>') +
         '</div>' +
       '</div>' +
     '</section>'
@@ -198,10 +195,10 @@ function renderArtifactsProfile(character) {
 }
 
 const EQUIPMENT_PIECES = {
-  '1': 'Casco',
-  '2': 'Pechera',
-  '3': 'Guantes',
-  '4': 'Calzado'
+  '1': 'casco',
+  '2': 'pechera',
+  '3': 'guantes',
+  '4': 'calzado'
 };
 
 function parsePieceNumbers(value) {
@@ -244,8 +241,8 @@ function renderEquipmentSet(setId, pieceValue) {
         (pieceNames.length
           ? pieceNames.map(piece =>
               '<div class="profile-equipment-piece">' +
-                renderImage(imagePath('equipamientos', piece), piece, 'profile-equipment-piece-image', piece) +
-                '<span>' + escapeHtml(piece) + '</span>' +
+                renderImage(imagePath('equipamientos', setName + '_' + piece), piece, 'profile-equipment-piece-image', piece) +
+                '<span>' + escapeHtml(piece.charAt(0).toUpperCase() + piece.slice(1)) + '</span>' +
               '</div>'
             ).join('')
           : '<div class="profile-data-empty">No se especificaron las piezas.</div>') +
@@ -307,20 +304,17 @@ function renderEquipmentProfile(character) {
   );
 }
 
-function renderMonsterlingCard(name, monsterlings, slot, isLink, isLegendary) {
+function renderMonsterlingCard(name, monsterlings, isLink, isLegendary) {
   if (!hasValue(name)) return '';
 
   const monster = findByName(monsterlings, name);
   const effect = monster ? getField(monster, ['efecto de rango', 'efecto_de_rango', 'efecto']) : '';
   const link = monster ? getField(monster, ['enlace', 'link']) : '';
   const typeClass = isLegendary ? ' profile-monsterling-legendary' : '';
+  const linkClass = isLink ? ' profile-monsterling-link-slot' : '';
 
   return (
-    '<article class="profile-monsterling-card' + typeClass + '">' +
-      '<div class="profile-monsterling-top">' +
-        '<span class="profile-monsterling-slot">' + escapeHtml(slot) + '</span>' +
-        (isLink ? '<span class="profile-link-badge">LINK</span>' : '') +
-      '</div>' +
+    '<article class="profile-monsterling-card' + typeClass + linkClass + '">' +
       renderImage(imagePath('monsterlings', name), name, 'profile-monsterling-image') +
       '<h5>' + escapeHtml(name) + '</h5>' +
       (hasValue(effect)
@@ -328,8 +322,10 @@ function renderMonsterlingCard(name, monsterlings, slot, isLink, isLegendary) {
             escapeHtml(effect) + '</p></div>'
         : '<div class="profile-data-empty">Efecto no registrado.</div>') +
       (isLink && hasValue(link)
-        ? '<div class="profile-monsterling-link"><strong>Enlace</strong><p>' +
-            escapeHtml(link) + '</p></div>'
+        ? '<details class="profile-monsterling-link-toggle">' +
+            '<summary>Enlace</summary>' +
+            '<div class="profile-monsterling-link"><p>' + escapeHtml(link) + '</p></div>' +
+          '</details>'
         : '') +
     '</article>'
   );
@@ -353,28 +349,19 @@ function renderMonsterlingsProfile(character) {
     ? getField(recommendation, ['legendario'])
     : '';
 
+  const cards = normal.map((name, index) =>
+    renderMonsterlingCard(name, monsterlings, index === 0, false)
+  );
+
+  if (hasValue(legendary)) {
+    cards.push(renderMonsterlingCard(legendary, monsterlings, false, true));
+  }
+
   return (
     '<section class="character-profile-section">' +
       '<h3 class="character-profile-section-title">Monsterlings</h3>' +
       (recommendation
-        ? '<div class="profile-monsterling-groups">' +
-            '<div class="profile-monsterling-group">' +
-              '<h4>Normales</h4>' +
-              '<div class="profile-monsterling-grid">' +
-                normal.map((name, index) =>
-                  renderMonsterlingCard(name, monsterlings, 'Slot ' + (index + 1), index === 0, false)
-                ).join('') +
-              '</div>' +
-            '</div>' +
-            (hasValue(legendary)
-              ? '<div class="profile-monsterling-group profile-monsterling-group-legendary">' +
-                  '<h4>Legendario</h4>' +
-                  '<div class="profile-monsterling-grid profile-monsterling-grid-legendary">' +
-                    renderMonsterlingCard(legendary, monsterlings, 'Legendario', false, true) +
-                  '</div>' +
-                '</div>'
-              : '') +
-          '</div>'
+        ? '<div class="profile-monsterling-grid">' + cards.join('') + '</div>'
         : '<div class="profile-data-empty">No hay Monsterlings recomendados registrados.</div>') +
     '</section>'
   );
@@ -402,8 +389,8 @@ export function renderCharacterProfile(character) {
           '<h2>' + escapeHtml(name) + '</h2>' +
           '<div class="character-profile-meta">' +
             (hasValue(element) ? '<span class="element-label"><span class="element-dot"></span>' + escapeHtml(element) + '</span>' : '') +
-            (hasValue(role) ? '<span><strong>Rol:</strong> ' + escapeHtml(role) + '</span>' : '') +
-            (hasValue(range) ? '<span><strong>Alcance:</strong> ' + escapeHtml(range) + '</span>' : '') +
+            (hasValue(role) ? '<span>' + escapeHtml(role) + '</span>' : '') +
+            (hasValue(range) ? '<span>' + escapeHtml(range) + '</span>' : '') +
           '</div>' +
         '</div>' +
       '</header>' +
