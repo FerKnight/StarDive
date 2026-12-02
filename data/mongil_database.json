@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T16:33:59.032Z",
+  "generatedAt": "2026-12-02T16:37:04.455Z",
   "personajes": [
     {
       "id": "angel",
@@ -594,6 +594,14 @@
       "Sub estadistica": "ATQ 27%",
       "efecto de habilidad": "Atacar a un enemigo con Afliccion de fue concede Oda a las explosiones.\nOda a las explosiones\nAumenta el daño de fuego un 3,6 % y el daño de la habilidad especial un 12%. (Acumulucaiones maximas10m, Duracion: 15 s, las nuevas acumulaciones reinicial la duracion)\nUsar una habilidad especial aumenta el daño de habilidad de apoyo un 80% (Duracion: 15 s.)",
       "personaje_propio": "M.A.D."
+    },
+    {
+      "nombre": "La hoja de El Glitch",
+      "grado": "5",
+      "rol": "Apoyo",
+      "Sub estadistica": "Índice de crítico 21%",
+      "efecto de habilidad": "Usar una habilidad de relevo de rayo concede a todos los compañeros de equipo de rayo, con exepcion del personaje equipado un 20% de potenciador de ATQ ademas de un 0,1% adicional de potenciador de Daño de rayo y un 0,1% de potenciador de Indice de penetracion por cada 1% de indice de critico del personaje equipado. (Duracion: 15s)\nAsestar un ataque basico de rayo concede Datos con glitch\nDatos con Glitch\nEl daño de rayo aumenta un 20%, el daño critico aumenta un 30% y el indice de penetracion aumenta un 8%. (duracion: 4s)",
+      "personaje_propio": "Rue"
     }
   ],
   "monsterlings": [
