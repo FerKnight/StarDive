@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T06:28:14.937Z",
+  "generatedAt": "2026-12-02T16:33:59.032Z",
   "personajes": [
     {
       "id": "angel",
@@ -279,7 +279,7 @@
       "elemento": "Rayo",
       "tipo": "Apoyo",
       "rango": "Cuerpo a cuerpo",
-      "artefacto": ""
+      "artefacto": "La hoja de El Glitch"
     }
   ],
   "artefactos": [
@@ -330,6 +330,14 @@
       "Sub estadistica": "ATQ 20.25%",
       "efecto de habilidad": "El ATQ aumenta un 7 % si el personaje equipado es de tipo a distancia.\nUsar una habilidad especial aumenta el daño de Habilidad de apoyo un 7 % y el daño de Ataques básicos un 7 % (duración: 10 s).",
       "personaje_propio": "Angel"
+    },
+    {
+      "nombre": "Choque del tren desbocado",
+      "grado": "5",
+      "rol": "Luchador",
+      "Sub estadistica": "Daño crítico 45%",
+      "efecto de habilidad": "Al usar una Habilidad especial o Habilidad suprema, el daño de Habilidad especial de Viento aumenta un 74,8% y el daño de ataque basico de Viento aumenta un 49,8% (recarga: 10 s, duracion: 10s).",
+      "personaje_propio": "Chloe"
     },
     {
       "nombre": "Determinación del cazador de tigres",
@@ -554,14 +562,6 @@
       "Sub estadistica": "ATQ 27%",
       "efecto de habilidad": "Usar una habilidad de cambio aumenta el daño de neutralización un 7 % (recarga: 2 s, duración: 10 s).\nInfligir un ataque contra un enemigo aumenta el ATQ un 3 % (acumulaciones máximas: 3, recarga: 0,2 s, duración: 3 s, las nuevas acumulaciones reinician la duración).",
       "personaje_propio": ""
-    },
-    {
-      "nombre": "Choque del tren desbocado",
-      "grado": "5",
-      "rol": "Luchador",
-      "Sub estadistica": "Daño crítico 45%",
-      "efecto de habilidad": "Al usar una Habilidad especial o Habilidad suprema, el daño de Habilidad especial de Viento aumenta un 74,8% y el daño de ataque basico de Viento aumenta un 49,8% (recarga: 10 s, duracion: 10s).",
-      "personaje_propio": "Chloe"
     },
     {
       "nombre": "Un verano empapado de amor",
