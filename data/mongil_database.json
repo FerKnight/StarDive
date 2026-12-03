@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T19:25:00.476Z",
+  "generatedAt": "2026-12-03T18:39:26.987Z",
   "personajes": [
     {
       "id": "angel",
@@ -618,7 +618,7 @@
       "nombre": "Reginula",
       "tipo": "legendario",
       "region": "",
-      "efecto de rango": "",
+      "efecto de rango": "Todo el daño elemental +14% durante los 10s al usar la habilidad de cambio\nAl cambiar a otro personaje se obtiene el efecto de Luna creciente, que aumenta el daño de apoyo un 14% durante 7s (Recarga:4s)\nEl efecto Luna llena se obvtiene cuando el medidor de suprema esta al maximo, lo que aumenta el daño de habilidad suprema un 14% durante 7s (Recarga: 7s)",
       "enlace": ""
     },
     {
@@ -634,7 +634,7 @@
       "nombre": "Sorin",
       "tipo": "legendario",
       "region": "",
-      "efecto de rango": "",
+      "efecto de rango": "Daño de hielo +21% durante 12s al usar una habilidad de cambio.\nObtiene Ascension al golpear con una habilidad suprema de modo que el daño contra jefes aumente un 14% durante 5s.\nAl infligir daño de hielo al enemigo, inflige un daño de hielo adicional equivalente al 14% del daño base. (recarga:10s).",
       "enlace": ""
     },
     {
@@ -1778,7 +1778,7 @@
       "nombre": "Cria de espiritu",
       "tipo": "normal",
       "region": "Muwon",
-      "efecto de rango": "",
+      "efecto de rango": "Daño +6,25% contra enemigos normales durante 5s al atacar a un enemigo de viento 10 veces",
       "enlace": ""
     },
     {
@@ -1786,7 +1786,7 @@
       "nombre": "Espiritu ardilloso",
       "tipo": "normal",
       "region": "Muwon",
-      "efecto de rango": "",
+      "efecto de rango": "Daño +6,57% contra enemigos normales durante 5s al atacar a un enemigo de viento 10 veces",
       "enlace": ""
     },
     {
@@ -1794,7 +1794,7 @@
       "nombre": "Espiritu ventoso",
       "tipo": "normal",
       "region": "Muwon",
-      "efecto de rango": "",
+      "efecto de rango": "ATQ +3,13% al atcar a un emigo de viento 10 veces",
       "enlace": ""
     },
     {
@@ -1802,7 +1802,7 @@
       "nombre": "Espiritu rencoroso",
       "tipo": "normal",
       "region": "Muwon",
-      "efecto de rango": "",
+      "efecto de rango": "Daño de habilidad de apoyo de todos los compañeros +6,25% durante 5s al golpear con una habilidad de cambio",
       "enlace": ""
     },
     {
@@ -1810,7 +1810,7 @@
       "nombre": "Espiritu resentido",
       "tipo": "normal",
       "region": "Muwon",
-      "efecto de rango": "",
+      "efecto de rango": "Daño de habilidad de apoyo de todos los compañeros +6,57% durante 5s al golpear con una habilidad de cambio",
       "enlace": ""
     },
     {
@@ -1818,7 +1818,7 @@
       "nombre": "Tigre de nieve fantasmal",
       "tipo": "normal",
       "region": "Muwon",
-      "efecto de rango": "",
+      "efecto de rango": "Daño de contencion +6,25% durante 5s al golpear con una habilidad de cambio",
       "enlace": ""
     },
     {
@@ -1826,7 +1826,7 @@
       "nombre": "Tigre de piedra fantasmal",
       "tipo": "normal",
       "region": "Muwon",
-      "efecto de rango": "",
+      "efecto de rango": "Daño de contencion +8,4% durante 5s al golpear con una habilidad de cambio",
       "enlace": ""
     },
     {
@@ -1834,7 +1834,7 @@
       "nombre": "Lagarto arquero",
       "tipo": "normal",
       "region": "Muwon",
-      "efecto de rango": "",
+      "efecto de rango": "DEF +4,69% durante 5s al atacar a un enemigo de fuego 10 veces",
       "enlace": ""
     },
     {
@@ -1842,7 +1842,7 @@
       "nombre": "Lagarto arquero soleado",
       "tipo": "normal",
       "region": "Muwon",
-      "efecto de rango": "",
+      "efecto de rango": "DEF +4,93% durante 5s al atacar a un enemigo de fuego 10 veces",
       "enlace": ""
     },
     {
@@ -1850,7 +1850,7 @@
       "nombre": "Lagarto guerrero",
       "tipo": "normal",
       "region": "Muwon",
-      "efecto de rango": "",
+      "efecto de rango": "ATQ  de tierra +6,25% durante 10s al sufrir un impacto\n(Recarga: 20 s)",
       "enlace": ""
     },
     {
@@ -1858,7 +1858,7 @@
       "nombre": "Lagarto guerrero jefe",
       "tipo": "normal",
       "region": "Muwon",
-      "efecto de rango": "",
+      "efecto de rango": "ATQ  de tierra +6,57% durante 10s al sufrir un impacto\n(Recarga: 20 s)",
       "enlace": ""
     },
     {
@@ -1866,7 +1866,7 @@
       "nombre": "Croco",
       "tipo": "normal",
       "region": "Muwon",
-      "efecto de rango": "",
+      "efecto de rango": "DEF +4,69% durante 5s al atacar a enemigos normales 10 veces",
       "enlace": ""
     },
     {
@@ -1874,7 +1874,7 @@
       "nombre": "Dragon croco",
       "tipo": "normal",
       "region": "Muwon",
-      "efecto de rango": "",
+      "efecto de rango": "DEF +4,69% durante 5s al atacar a enemigos normales 10 veces",
       "enlace": ""
     },
     {
@@ -1882,7 +1882,7 @@
       "nombre": "Espadachin coneji",
       "tipo": "normal",
       "region": "Muwon",
-      "efecto de rango": "",
+      "efecto de rango": "RES al viento del objetivo -5% durante 5s al usar un contrataque con evasion",
       "enlace": ""
     },
     {
@@ -1890,7 +1890,7 @@
       "nombre": "Sapo blindado",
       "tipo": "normal",
       "region": "Muwon",
-      "efecto de rango": "",
+      "efecto de rango": "DEF de todos los compañeros +6% durante 5s al recibir un impacto de jefe enemigo (Recarga: 20s)",
       "enlace": ""
     },
     {
@@ -1898,7 +1898,7 @@
       "nombre": "Guerrero quelonio",
       "tipo": "normal",
       "region": "Muwon",
-      "efecto de rango": "",
+      "efecto de rango": "DEF +6% durante 10s al asestar un golpe crítico a un enemigo jefe",
       "enlace": ""
     },
     {
@@ -1906,7 +1906,7 @@
       "nombre": "Tortarbol",
       "tipo": "normal",
       "region": "Muwon",
-      "efecto de rango": "",
+      "efecto de rango": "DEF +6% durante 10s al asestar un golpe crítico a un enemigo jefe",
       "enlace": ""
     },
     {
@@ -1914,7 +1914,7 @@
       "nombre": "Sunek",
       "tipo": "normal",
       "region": "Muwon",
-      "efecto de rango": "",
+      "efecto de rango": "DEF +4.7 % durante 5 s al atacar enemigo viento10 veces",
       "enlace": ""
     },
     {
@@ -1922,7 +1922,7 @@
       "nombre": "Suhwa",
       "tipo": "normal",
       "region": "Muwon",
-      "efecto de rango": "",
+      "efecto de rango": "DEF +4.7 % durante 5 s al atacar enemigo viento10 veces",
       "enlace": ""
     },
     {
@@ -1930,7 +1930,7 @@
       "nombre": "Sombra roja",
       "tipo": "normal",
       "region": "Muwon",
-      "efecto de rango": "",
+      "efecto de rango": "Daño critico +11% durante 4s al usar una habilidad especial de hielo",
       "enlace": ""
     },
     {
@@ -1938,7 +1938,7 @@
       "nombre": "Sombra azul",
       "tipo": "normal",
       "region": "Muwon",
-      "efecto de rango": "",
+      "efecto de rango": "Daño de hielo de habilidad especial +11,55% al atacr con una habilidad especial de hielo",
       "enlace": ""
     },
     {
@@ -1946,7 +1946,7 @@
       "nombre": "Nagi",
       "tipo": "normal",
       "region": "Muwon",
-      "efecto de rango": "",
+      "efecto de rango": "Daño de viento +11% durante 10s al golpear con una habilidad de cambio",
       "enlace": ""
     },
     {
@@ -1954,7 +1954,7 @@
       "nombre": "OchoB",
       "tipo": "normal",
       "region": "Sector 3",
-      "efecto de rango": "",
+      "efecto de rango": "Daño de rayo +6.25 % al atacar a un enemigo de rayo 10 veces",
       "enlace": ""
     },
     {
@@ -1962,7 +1962,7 @@
       "nombre": "RojoB",
       "tipo": "normal",
       "region": "Sector 3",
-      "efecto de rango": "",
+      "efecto de rango": "Daño de rayo +6.57 % al atacar a un enemigo de rayo 10 veces",
       "enlace": ""
     },
     {
@@ -1970,7 +1970,7 @@
       "nombre": "Hak-yu",
       "tipo": "normal",
       "region": "Sector 3",
-      "efecto de rango": "",
+      "efecto de rango": "Daño de soporte +6.25 % durante 5 s al atacar a enemigos físicos",
       "enlace": ""
     },
     {
@@ -1978,7 +1978,7 @@
       "nombre": "CapQ",
       "tipo": "normal",
       "region": "Sector 3",
-      "efecto de rango": "",
+      "efecto de rango": "Daño de soporte +6.57 % durante 5 s al atacar a enemigos físicos",
       "enlace": ""
     },
     {
@@ -1986,7 +1986,7 @@
       "nombre": "Promo",
       "tipo": "normal",
       "region": "Sector 3",
-      "efecto de rango": "",
+      "efecto de rango": "Daño de supresión +6.25 % durante 5s al recibir 10 golpes",
       "enlace": ""
     },
     {
@@ -1994,7 +1994,7 @@
       "nombre": "Bizpomo",
       "tipo": "normal",
       "region": "Sector 3",
-      "efecto de rango": "",
+      "efecto de rango": "Daño de supresión +6.57 % durante 5s al recibir 10 golpes",
       "enlace": ""
     },
     {
@@ -2002,7 +2002,7 @@
       "nombre": "Piiipo",
       "tipo": "normal",
       "region": "Sector 3",
-      "efecto de rango": "",
+      "efecto de rango": "DEF +4.69% for 5s upon attacking Ice enemy 10 time",
       "enlace": ""
     },
     {
@@ -2010,7 +2010,7 @@
       "nombre": "Coloso",
       "tipo": "normal",
       "region": "Sector 3",
-      "efecto de rango": "",
+      "efecto de rango": "Daño de tierra +8% durante 10s al asestar un golpe crítico con un ataque tierra",
       "enlace": ""
     },
     {
@@ -2018,7 +2018,7 @@
       "nombre": "Coloso ajustado",
       "tipo": "normal",
       "region": "Sector 3",
-      "efecto de rango": "",
+      "efecto de rango": "Daño de tierra +8.4% durante 10s al atacar 10 veces con debilidad elemental del objetivo",
       "enlace": ""
     },
     {
@@ -2026,7 +2026,7 @@
       "nombre": "Horda de chatarra",
       "tipo": "normal",
       "region": "Sector 3",
-      "efecto de rango": "",
+      "efecto de rango": "El daño de los ataques básicos aumenta un +11 % durante 10 s al ejecutar una Habilidad de cambio.",
       "enlace": ""
     },
     {
@@ -2034,7 +2034,7 @@
       "nombre": "Horda limpia",
       "tipo": "normal",
       "region": "Sector 3",
-      "efecto de rango": "",
+      "efecto de rango": "RES Viento +11,55 % durante 10 segundos al atacar a un enemigo jefe 10 veces.",
       "enlace": ""
     },
     {
@@ -2042,7 +2042,7 @@
       "nombre": "Basurator",
       "tipo": "normal",
       "region": "Sector 3",
-      "efecto de rango": "",
+      "efecto de rango": "Daño de Habilidad de Cambio +11 % al usar una Habilidad de Cambio para atacar a un enemigo con la Aflicción de Rayo",
       "enlace": ""
     },
     {
@@ -2050,7 +2050,7 @@
       "nombre": "Silbinator",
       "tipo": "normal",
       "region": "Sector 3",
-      "efecto de rango": "",
+      "efecto de rango": "Daño Crítico +11,55 % durante 10 s tras atacar a un enemigo jefe 10 veces.",
       "enlace": ""
     },
     {
@@ -2058,7 +2058,7 @@
       "nombre": "Agarrin",
       "tipo": "normal",
       "region": "Sector 3",
-      "efecto de rango": "",
+      "efecto de rango": "Daño de refriega +6,25 % al atacar a un objetivo con Debilidad elemental",
       "enlace": ""
     },
     {
@@ -2066,7 +2066,7 @@
       "nombre": "Felicin",
       "tipo": "normal",
       "region": "Sector 3",
-      "efecto de rango": "",
+      "efecto de rango": "Daño de refriega +6,57 % al atacar a un objetivo con Debilidad elemental",
       "enlace": ""
     },
     {
@@ -2074,7 +2074,7 @@
       "nombre": "Machacador",
       "tipo": "normal",
       "region": "Sector 3",
-      "efecto de rango": "",
+      "efecto de rango": "PS +4,69 % durante 5 s al atacar a un enemigo de tipo Rayo 10 veces",
       "enlace": ""
     },
     {
@@ -2082,7 +2082,7 @@
       "nombre": "Titus",
       "tipo": "normal",
       "region": "Sector 3",
-      "efecto de rango": "",
+      "efecto de rango": "DEF +4,69 % durante 5 s al atacar a un enemigo de tipo Rayo 10 veces",
       "enlace": ""
     },
     {
@@ -2090,7 +2090,7 @@
       "nombre": "Mechrodon",
       "tipo": "normal",
       "region": "Sector 3",
-      "efecto de rango": "",
+      "efecto de rango": "Daño de Hielo +8 % durante 10 s al ejecutar una Habilidad suprema",
       "enlace": ""
     },
     {
@@ -2098,7 +2098,7 @@
       "nombre": "Blanquin",
       "tipo": "normal",
       "region": "Sector 3",
-      "efecto de rango": "",
+      "efecto de rango": "RES al hielo -8.4% durante 10 s tras acertar con una Habilidad suprema",
       "enlace": ""
     },
     {
@@ -2106,7 +2106,7 @@
       "nombre": "Temerario",
       "tipo": "normal",
       "region": "Sector 3",
-      "efecto de rango": "",
+      "efecto de rango": "Daño de neutralización +6,25 % durante 5 s al atacar a un enemigo de tipo Hielo",
       "enlace": ""
     },
     {
@@ -2114,7 +2114,7 @@
       "nombre": "Temible",
       "tipo": "normal",
       "region": "Sector 3",
-      "efecto de rango": "",
+      "efecto de rango": "Daño de neutralización +6,57 % durante 5 s al atacar a un enemigo de tipo Hielo",
       "enlace": ""
     },
     {
@@ -2122,7 +2122,7 @@
       "nombre": "Lodo",
       "tipo": "normal",
       "region": "Sector 3",
-      "efecto de rango": "",
+      "efecto de rango": "Daño de tierra +6,25 % durante 5 s tras recibir 10 golpes.",
       "enlace": ""
     },
     {
@@ -2130,7 +2130,7 @@
       "nombre": "Ragnadon",
       "tipo": "normal",
       "region": "Sector 3",
-      "efecto de rango": "",
+      "efecto de rango": "RES al Fuego -8 % durante 10 s tras atacar a un enemigo de tipo jefe 10 veces",
       "enlace": ""
     },
     {
@@ -2138,7 +2138,7 @@
       "nombre": "Raptor fidelis",
       "tipo": "normal",
       "region": "Sector 3",
-      "efecto de rango": "",
+      "efecto de rango": "Probabilidad de crítico +11 % al usar ataques de elemento Rayo contra un enemigo que sufre el estado Rayo",
       "enlace": ""
     },
     {
@@ -2146,7 +2146,7 @@
       "nombre": "Raptor altus",
       "tipo": "normal",
       "region": "Sector 3",
-      "efecto de rango": "",
+      "efecto de rango": "Daño de Rayo +11,55 % durante 10 s al usar una Habilidad suprema",
       "enlace": ""
     },
     {
@@ -2154,7 +2154,7 @@
       "nombre": "El mas alla",
       "tipo": "normal",
       "region": "Sector 3",
-      "efecto de rango": "",
+      "efecto de rango": "Probabilidad de crítico +11 % durante 10 s tras utilizar una Habilidad suprema",
       "enlace": ""
     },
     {
@@ -2162,7 +2162,7 @@
       "nombre": "Olvido",
       "tipo": "normal",
       "region": "Sector 3",
-      "efecto de rango": "",
+      "efecto de rango": "RES Viento -11,55 % durante 10 s al atacar con una Habilidad Especial de tipo Viento",
       "enlace": ""
     }
   ],
