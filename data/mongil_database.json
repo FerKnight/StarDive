@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T18:39:26.987Z",
+  "generatedAt": "2026-12-05T20:03:36.186Z",
   "personajes": [
     {
       "id": "angel",
@@ -3295,6 +3295,28 @@
       ]
     },
     {
+      "id": "ejecutor_sangreferrea",
+      "nombre": "Ejecutor Sangreferrea",
+      "efecto_2_piezas": "Daño de rayo de todos los compañeros +5% durante 10 s al usar una habilidad de relevo.\nIndice de critico +5% durante 10 s al usar una habilidad de apoyo.",
+      "efecto_4_piezas": "",
+      "piezas": [
+        {
+          "conjunto_id": "ejecutor_sangreferrea",
+          "conjunto": "Ejecutor Sangreferrea",
+          "pieza": "pechera",
+          "efecto_pieza": "",
+          "donde_conseguir": ""
+        },
+        {
+          "conjunto_id": "ejecutor_sangreferrea",
+          "conjunto": "Ejecutor Sangreferrea",
+          "pieza": "guantes",
+          "efecto_pieza": "",
+          "donde_conseguir": ""
+        }
+      ]
+    },
+    {
       "id": "el_sin_nombre",
       "nombre": "El sin nombre",
       "efecto_2_piezas": "Daño de viento de ataque basico +5%",
@@ -3635,10 +3657,32 @@
       ]
     },
     {
-      "id": "senor_de_la_cienaga",
-      "nombre": "Señor de la ciénaga",
+      "id": "senor_de_la_chatarra",
+      "nombre": "Señor de la chatarra",
       "efecto_2_piezas": "ATQ de todos los compañeros +5% durante 10 segundos al usar una habilidad suprema",
       "efecto_4_piezas": "",
+      "piezas": [
+        {
+          "conjunto_id": "senor_de_la_chatarra",
+          "conjunto": "Señor de la chatarra",
+          "pieza": "casco",
+          "efecto_pieza": "",
+          "donde_conseguir": ""
+        },
+        {
+          "conjunto_id": "senor_de_la_chatarra",
+          "conjunto": "Señor de la chatarra",
+          "pieza": "calzado",
+          "efecto_pieza": "",
+          "donde_conseguir": ""
+        }
+      ]
+    },
+    {
+      "id": "senor_de_la_cienaga",
+      "nombre": "Señor de la ciénaga",
+      "efecto_2_piezas": "Daño de hielo de todos los compañeros +5% durante 5s al conceder un escudo",
+      "efecto_4_piezas": "Daño de debilidad elemental recibido por el objetivo +10% durante 5s al atacar a un enemigo que sufra aflicción de hielo y aturdimiento",
       "piezas": [
         {
           "conjunto_id": "senor_de_la_cienaga",
@@ -3673,8 +3717,8 @@
     {
       "id": "sirius",
       "nombre": "Sirius",
-      "efecto_2_piezas": "Daño de hielo de todos los compañeros +5% durante 5s al conceder un escudo",
-      "efecto_4_piezas": "Daño de debilidad elemental recibido por el objetivo +10% durante 5s al atacar a un enemigo que sufra aflicción de hielo y aturdimiento",
+      "efecto_2_piezas": "Daño de tierra de todos los compañeros +7,5% durante 5s al usar una habilidad de apoyo",
+      "efecto_4_piezas": "Daño de apoyo +7,5% durante 5s al usar una habilidad de cambio",
       "piezas": [
         {
           "conjunto_id": "sirius",
@@ -3709,8 +3753,8 @@
     {
       "id": "tirano_del_bosque",
       "nombre": "Tirano del bosque",
-      "efecto_2_piezas": "Daño de tierra de todos los compañeros +7,5% durante 5s al usar una habilidad de apoyo",
-      "efecto_4_piezas": "Daño de apoyo +7,5% durante 5s al usar una habilidad de cambio",
+      "efecto_2_piezas": "Daño de hielo +7,5% durante 3s al usar un ataque básico",
+      "efecto_4_piezas": "Índice de crítico +5% durante 5s al atacar a un enemigo con aflicción de hielo",
       "piezas": [
         {
           "conjunto_id": "tirano_del_bosque",
@@ -3745,8 +3789,8 @@
     {
       "id": "vanguardia_de_victoria",
       "nombre": "Vanguardia de victoria",
-      "efecto_2_piezas": "Daño de hielo +7,5% durante 3s al usar un ataque básico",
-      "efecto_4_piezas": "Índice de crítico +5% durante 5s al atacar a un enemigo con aflicción de hielo",
+      "efecto_2_piezas": "Daño de debilidad elemental del objetivo recibido +10% durante 5s al atacar a un enemigo con aflicción de tierra",
+      "efecto_4_piezas": "",
       "piezas": [
         {
           "conjunto_id": "vanguardia_de_victoria",
@@ -3767,78 +3811,34 @@
     {
       "id": "viento_de_poniente",
       "nombre": "Viento de poniente",
-      "efecto_2_piezas": "Daño de debilidad elemental del objetivo recibido +10% durante 5s al atacar a un enemigo con aflicción de tierra",
-      "efecto_4_piezas": "",
-      "piezas": [
-        {
-          "conjunto_id": "viento_de_poniente",
-          "conjunto": "Viento de poniente",
-          "pieza": "casco",
-          "efecto_pieza": "",
-          "donde_conseguir": ""
-        },
-        {
-          "conjunto_id": "viento_de_poniente",
-          "conjunto": "Viento de poniente",
-          "pieza": "pechera",
-          "efecto_pieza": "",
-          "donde_conseguir": ""
-        },
-        {
-          "conjunto_id": "viento_de_poniente",
-          "conjunto": "Viento de poniente",
-          "pieza": "guantes",
-          "efecto_pieza": "",
-          "donde_conseguir": ""
-        },
-        {
-          "conjunto_id": "viento_de_poniente",
-          "conjunto": "Viento de poniente",
-          "pieza": "calzado",
-          "efecto_pieza": "",
-          "donde_conseguir": ""
-        }
-      ]
-    },
-    {
-      "id": "senor_de_la_chatarra",
-      "nombre": "Señor de la chatarra",
       "efecto_2_piezas": "Daño de tierra +8 % durante 3 s al usar un ataque básico",
       "efecto_4_piezas": "Daño de tierra +10 % durante 5 s al usar una habilidad de cambio contra un enemigo con aflicción de tierra",
       "piezas": [
         {
-          "conjunto_id": "senor_de_la_chatarra",
-          "conjunto": "Señor de la chatarra",
+          "conjunto_id": "viento_de_poniente",
+          "conjunto": "Viento de poniente",
           "pieza": "casco",
           "efecto_pieza": "",
           "donde_conseguir": ""
         },
         {
-          "conjunto_id": "senor_de_la_chatarra",
-          "conjunto": "Señor de la chatarra",
-          "pieza": "calzado",
-          "efecto_pieza": "",
-          "donde_conseguir": ""
-        }
-      ]
-    },
-    {
-      "id": "ejecutor_sangreferrea",
-      "nombre": "Ejecutor Sangreferrea",
-      "efecto_2_piezas": "Daño de rayo de todos los compañeros +5% durante 10 s al usar una habilidad de relevo.\nIndice de critico +5% durante 10 s al usar una habilidad de apoyo.",
-      "efecto_4_piezas": "",
-      "piezas": [
-        {
-          "conjunto_id": "ejecutor_sangreferrea",
-          "conjunto": "Ejecutor Sangreferrea",
+          "conjunto_id": "viento_de_poniente",
+          "conjunto": "Viento de poniente",
           "pieza": "pechera",
           "efecto_pieza": "",
           "donde_conseguir": ""
         },
         {
-          "conjunto_id": "ejecutor_sangreferrea",
-          "conjunto": "Ejecutor Sangreferrea",
+          "conjunto_id": "viento_de_poniente",
+          "conjunto": "Viento de poniente",
           "pieza": "guantes",
+          "efecto_pieza": "",
+          "donde_conseguir": ""
+        },
+        {
+          "conjunto_id": "viento_de_poniente",
+          "conjunto": "Viento de poniente",
+          "pieza": "calzado",
           "efecto_pieza": "",
           "donde_conseguir": ""
         }
